@@ -1,0 +1,13 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: app_laravel
+    ports:
+      - "8000:8000"
+    volumes:
+      - ..:/app
+    working_dir: /app
+    tty: true
+    stdin_open: true
