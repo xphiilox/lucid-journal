@@ -1,0 +1,8 @@
+{
+  "name": "lucid-journal-frontend",
+  "private": true,
+  "scripts": {
+    "dev": "echo \"Frontend app is not scaffolded yet.\"",
+    "build": "echo \"Frontend app is not scaffolded yet.\""
+  }
+}
