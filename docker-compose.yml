@@ -13,3 +13,15 @@ services:
     tty: true
     stdin_open: true
     restart: unless-stopped
+
+  frontend:
+    image: lucid_journal_frontend
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: lucid_journal_frontend
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+    restart: unless-stopped

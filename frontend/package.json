@@ -2,7 +2,13 @@
   "name": "lucid-journal-frontend",
   "private": true,
   "scripts": {
-    "dev": "echo \"Frontend app is not scaffolded yet.\"",
-    "build": "echo \"Frontend app is not scaffolded yet.\""
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3000"
+  },
+  "dependencies": {
+    "next": "16.2.9",
+    "react": "19.2.1",
+    "react-dom": "19.2.1"
   }
 }
