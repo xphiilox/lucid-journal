@@ -88,7 +88,8 @@ body {
 }
 
 .nav a,
-.nav button {
+.nav button,
+.nav span {
   display: inline-flex;
   min-height: 44px;
   align-items: center;
@@ -374,7 +375,8 @@ body {
   }
 
   .nav a,
-  .nav button {
+  .nav button,
+  .nav span {
     min-width: 76px;
     min-height: 54px;
     padding: 0 10px;
